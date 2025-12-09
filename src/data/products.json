@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Noodles Twistara Premium",
+    "price": 18.99,
+    "rating": 4.9,
+    "deliveryTime": "15-20 min",
+    "category": "noodles",
+    "image": "https://images.unsplash.com/photo-1741243412484-558eb91fe8c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjByYW1lbiUyMG5vb2RsZXN8ZW58MXx8fHwxNzY1MjkyMzgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Délicieux nouilles artisanales servies avec une sauce épicée signature, légumes croquants et herbes fraîches. Un voyage culinaire asiatique raffiné."
+  },
+  {
+    "id": 2,
+    "name": "Velvet Soup Royale",
+    "price": 14.50,
+    "rating": 4.8,
+    "deliveryTime": "10-15 min",
+    "category": "soup",
+    "image": "https://images.unsplash.com/photo-1623073284788-0d846f75e329?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwc291cCUyMGJvd2x8ZW58MXx8fHwxNzY1MjE0ODE5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Soupe veloutée aux champignons sauvages, crème de truffe et croûtons dorés. Une explosion de saveurs réconfortantes."
+  },
+  {
+    "id": 3,
+    "name": "Golden Chicken Supreme",
+    "price": 24.99,
+    "rating": 5.0,
+    "deliveryTime": "20-25 min",
+    "category": "chicken",
+    "image": "https://images.unsplash.com/photo-1590764888471-ff30884f397b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwY2hpY2tlbiUyMGRpc2h8ZW58MXx8fHwxNzY1MjkyMzgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Poulet fermier rôti à la perfection, accompagné de légumes de saison grillés et sauce au miel et thym. Un classique revisité."
+  },
+  {
+    "id": 4,
+    "name": "Celestial Cake Delight",
+    "price": 12.99,
+    "rating": 4.9,
+    "deliveryTime": "5-10 min",
+    "category": "dessert",
+    "image": "https://images.unsplash.com/photo-1633062781822-e32867fe7d4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBkZXNzZXJ0JTIwY2FrZXxlbnwxfHx8fDE3NjUyOTIzODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Gâteau moelleux aux fruits rouges, crème chantilly vanille et coulis de framboises. Une douceur irrésistible."
+  },
+  {
+    "id": 5,
+    "name": "Pasta Divina al Tartufo",
+    "price": 26.50,
+    "rating": 4.9,
+    "deliveryTime": "18-22 min",
+    "category": "pasta",
+    "image": "https://images.unsplash.com/photo-1676300184847-4ee4030409c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwcGFzdGElMjBkaXNofGVufDF8fHx8MTc2NTI4NzMwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Pâtes fraîches maison à la truffe noire, parmesan vieilli et huile d'olive extra vierge. L'essence de l'Italie."
+  },
+  {
+    "id": 6,
+    "name": "Imperial Sushi Selection",
+    "price": 32.99,
+    "rating": 5.0,
+    "deliveryTime": "25-30 min",
+    "category": "sushi",
+    "image": "https://images.unsplash.com/photo-1489420716170-60870f8d5bd9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwc3VzaGklMjBwbGF0dGVyfGVufDF8fHx8MTc2NTI5MjM4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Assortiment de sushis et sashimis de poissons nobles, préparés par nos chefs experts. Fraîcheur et raffinement garantis."
+  },
+  {
+    "id": 7,
+    "name": "Wagyu Steak Prestige",
+    "price": 45.99,
+    "rating": 5.0,
+    "deliveryTime": "30-35 min",
+    "category": "steak",
+    "image": "https://images.unsplash.com/photo-1712711105513-56ae28c7f4ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzdGVhayUyMGRpbm5lcnxlbnwxfHx8fDE3NjUyOTIzODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Steak Wagyu A5 grillé à la perfection, pommes de terre fondantes et réduction au vin rouge. L'excellence incarnée."
+  },
+  {
+    "id": 8,
+    "name": "Garden Fresh Salad Bowl",
+    "price": 16.99,
+    "rating": 4.7,
+    "deliveryTime": "10-12 min",
+    "category": "salad",
+    "image": "https://images.unsplash.com/photo-1758721218560-aec50748d450?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwc2FsYWQlMjBib3dsfGVufDF8fHx8MTc2NTI5MjM4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Salade composée de légumes bio, quinoa, avocat, graines de tournesol et vinaigrette maison au citron. Fraîcheur et vitalité."
+  },
+  {
+    "id": 9,
+    "name": "Artisan Burger Deluxe",
+    "price": 22.50,
+    "rating": 4.8,
+    "deliveryTime": "20-25 min",
+    "category": "burger",
+    "image": "https://images.unsplash.com/photo-1633424234673-c8cd0f4df77b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwYnVyZ2VyJTIwZ291cm1ldHxlbnwxfHx8fDE3NjUyOTIzODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Burger gourmet avec bœuf Black Angus, fromage affiné, bacon croustillant et sauce signature. Pain brioché artisanal."
+  },
+  {
+    "id": 10,
+    "name": "Chocolate Symphony",
+    "price": 14.99,
+    "rating": 5.0,
+    "deliveryTime": "8-12 min",
+    "category": "dessert",
+    "image": "https://images.unsplash.com/photo-1590080962109-8ecca91c26c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBjaG9jb2xhdGUlMjBkZXNzZXJ0fGVufDF8fHx8MTc2NTI5MjM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+    "description": "Fondant au chocolat noir 70%, cœur coulant, glace vanille de Madagascar et éclats de noisettes caramélisées. Pure indulgence."
+  }
+]
